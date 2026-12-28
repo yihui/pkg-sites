@@ -44,6 +44,9 @@ jobs:
         run: |
           git submodule update --init --remote --recursive
 
+      - name: Build index
+        run: python3 build-index.py
+
       - name: Commit and push if changed
         run: |
           git add -A
