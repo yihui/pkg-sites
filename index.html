@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Documentation sites for Yihui Xie's R packages and books.">
+  <title>Yihui Xie - Package and book sites</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f7f8fa;
+      --surface: #fff;
+      --text: #172033;
+      --muted: #687086;
+      --border: #e4e7ec;
+      --accent: #8a4fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 64px 0;
+    }
+    header { margin-bottom: 48px; }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+    header p { margin: 0; color: var(--muted); }
+    section + section { margin-top: 48px; }
+    section > h1 {
+      margin: 0 0 16px;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      position: relative;
+      min-height: 148px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      color: inherit;
+      text-decoration: none;
+      transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: #cbcfd8;
+      box-shadow: 0 10px 28px rgb(23 32 51 / 8%);
+    }
+    .card:focus-visible {
+      outline: 3px solid rgb(138 79 255 / 25%);
+      outline-offset: 3px;
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 1.08rem;
+      line-height: 1.25;
+    }
+    .card p { margin: 10px 44px 0 0; color: var(--muted); font-size: 0.92rem; }
+    .badge {
+      flex: none;
+      border-radius: 999px;
+      background: #eef0f4;
+      padding: 4px 8px;
+      color: #596176;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+    .badge.accent { background: #eee7ff; color: #7040c9; }
+    .arrow {
+      position: absolute;
+      right: 20px;
+      bottom: 16px;
+      color: var(--muted);
+      font-size: 1.25rem;
+      transition: transform 150ms ease;
+    }
+    .card:hover .arrow { transform: translateX(3px); color: var(--accent); }
+    @media (prefers-reduced-motion: reduce) {
+      .card, .arrow { transition: none; }
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #11141b;
+        --surface: #1a1e27;
+        --text: #edf0f7;
+        --muted: #adb5c7;
+        --border: #303644;
+        --accent: #b89cff;
+      }
+      .card:hover { border-color: #4a5161; box-shadow: 0 10px 28px rgb(0 0 0 / 24%); }
+      .badge { background: #303644; color: #c7cede; }
+      .badge.accent { background: #392b55; color: #c9afff; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Yihui Xie</h1>
+      <p>Package documentation and books</p>
+    </header>
+      <section aria-labelledby="packages">
+        <h1 id="packages">Packages</h1>
+        <div class="grid">
+        <a class="card" href="./gglite/">
+          <div class="card-top">
+            <h2>gglite</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>gglite: Lightweight Data Visualization via the Grammar of Graphics</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./knitr/">
+          <div class="card-top">
+            <h2>knitr</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>knitr: A General-Purpose Package for Dynamic Report Generation in R</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./knitr-examples/">
+          <div class="card-top">
+            <h2>knitr examples</h2>
+            <span class="badge accent">Playground</span>
+          </div>
+          <p>knitr examples</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./litedown/">
+          <div class="card-top">
+            <h2>litedown</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>litedown: A Lightweight Version of R Markdown</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./lt/">
+          <div class="card-top">
+            <h2>lt</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>lt: Lightweight Tables via JSON Specs and JavaScript</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./mime/">
+          <div class="card-top">
+            <h2>mime</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>mime: Map Filenames to MIME Types</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./rolldown/">
+          <div class="card-top">
+            <h2>rolldown</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>rolldown: R Markdown Output Formats for Storytelling</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./servr/">
+          <div class="card-top">
+            <h2>servr</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>servr: A Simple HTTP Server to Serve Static Files or Dynamic Documents</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./testit/">
+          <div class="card-top">
+            <h2>testit</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>testit: A Simple Package for Testing R Packages</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./tinyimg/">
+          <div class="card-top">
+            <h2>tinyimg</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>tinyimg: Optimize and Compress Images</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./xfun/">
+          <div class="card-top">
+            <h2>xfun</h2>
+            <span class="badge">Package</span>
+          </div>
+          <p>xfun: Supporting Functions for Packages Maintained by ‘Yihui Xie’</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+      </section>
+      <section aria-labelledby="books">
+        <h1 id="books">Books</h1>
+        <div class="grid">
+        <a class="card" href="./blogdown/">
+          <div class="card-top">
+            <h2>blogdown</h2>
+            <span class="badge">Book</span>
+          </div>
+          <p>blogdown: Creating Websites with R Markdown</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./bookdown/">
+          <div class="card-top">
+            <h2>bookdown</h2>
+            <span class="badge">Book</span>
+          </div>
+          <p>bookdown: Authoring Books and Technical Documents with R Markdown</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./rmarkdown-book/">
+          <div class="card-top">
+            <h2>rmarkdown-book</h2>
+            <span class="badge">Book</span>
+          </div>
+          <p>R Markdown: The Definitive Guide</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="card" href="./rmarkdown-cookbook/">
+          <div class="card-top">
+            <h2>rmarkdown-cookbook</h2>
+            <span class="badge">Book</span>
+          </div>
+          <p>R Markdown Cookbook</p>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+      </section>
+  </main>
+</body>
+</html>
