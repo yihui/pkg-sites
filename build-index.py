@@ -17,12 +17,6 @@ BOOKS = {
     "blogdown",
 }
 
-def title_for(path: str) -> str:
-    if path == "knitr-examples":
-        return "knitr examples"
-    return path
-
-
 def description_for(path: str, category: str) -> str:
     index = ROOT / path / "index.html"
     if index.is_file():
@@ -53,7 +47,6 @@ def read_submodules() -> list[tuple[str, str]]:
 
 
 def render_card(path: str, category: str) -> str:
-    title = title_for(path)
     if path == "knitr-examples":
         badge = '<span class="badge accent">Playground</span>'
     elif category == "Books":
@@ -64,7 +57,7 @@ def render_card(path: str, category: str) -> str:
 
     return f"""        <a class="card" href="./{html.escape(path)}/">
           <div class="card-top">
-            <h2>{html.escape(title)}</h2>
+        <h2>{html.escape(path)}</h2>
             {badge}
           </div>
           <p>{html.escape(description)}</p>
